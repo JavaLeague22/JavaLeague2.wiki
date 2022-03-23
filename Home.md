@@ -2,7 +2,7 @@ Welcome to the JavaLeague2 wiki!
 
 * Business Analyst - Chelsea
 * Architect - Shafir
-* DevOps - Bailey
+* DevOps - Bailey (Person Class)
 * Q/A - Sushil
 * Team Lead - Anatalio
 
